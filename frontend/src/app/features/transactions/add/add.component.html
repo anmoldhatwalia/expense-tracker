@@ -1,0 +1,20 @@
+<div class="card">
+  <h3>Add Transaction</h3>
+
+  <form (ngSubmit)="add()">
+
+    <input type="number" [(ngModel)]="form.amount" name="amount" placeholder="Amount" required />
+
+    <input type="text" [(ngModel)]="form.category" name="category" placeholder="Category (Food, Travel...)" required />
+
+    <select [(ngModel)]="form.type" name="type">
+      <option value="expense">Expense</option>
+      <option value="income">Income</option>
+    </select>
+    
+    <textarea [(ngModel)]="form.note" name="note" placeholder="Add a note (optional)"></textarea>
+
+    <button type="submit">Add Transaction</button>
+
+  </form>
+</div>

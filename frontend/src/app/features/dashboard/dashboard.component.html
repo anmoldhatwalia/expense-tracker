@@ -1,0 +1,40 @@
+<div class="dashboard">
+
+  <h2>Dashboard</h2>
+
+  <!-- Summary Cards -->
+  <div class="cards">
+
+    <div class="card income">
+      <h3>Income</h3>
+      <p>₹ {{ totalIncome }}</p>
+    </div>
+
+    <div class="card expense">
+      <h3>Expense</h3>
+      <p>₹ {{ totalExpense }}</p>
+    </div>
+
+    <div class="card balance">
+      <h3>Balance</h3>
+      <p>₹ {{ balance }}</p>
+    </div>
+
+  </div>
+
+  <!-- Recent Transactions -->
+  <div class="recent">
+    <h3>Recent Transactions</h3>
+
+    <ul>
+      <li *ngFor="let t of transactions.slice(0,5)">
+        {{ t.category }} - ₹{{ t.amount }}
+        <span [class.income]="t.type==='income'"
+              [class.expense]="t.type==='expense'">
+          ({{ t.type }})
+        </span>
+      </li>
+    </ul>
+  </div>
+
+</div>

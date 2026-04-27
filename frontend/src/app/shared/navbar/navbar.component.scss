@@ -1,0 +1,63 @@
+.navbar {
+  height: 60px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+/* Left */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu-btn {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.left h3 {
+  margin: 0;
+  color: #1e293b;
+}
+
+/* Right */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.avatar {
+  font-size: 18px;
+}
+
+.name {
+  font-size: 14px;
+  color: #475569;
+}
+
+/* Logout button */
+.logout-btn {
+  padding: 6px 12px;
+  background: #ef4444;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}

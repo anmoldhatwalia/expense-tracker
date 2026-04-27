@@ -1,0 +1,43 @@
+<div class="list-container">
+
+  <h2>Transactions</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Category</th>
+        <th>Amount</th>
+        <th>Type</th>
+        <th>Note</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let t of transactions">
+
+        <td>{{ t.date | date:'dd MMM yyyy' }}</td>
+
+        <td>{{ t.category }}</td>
+
+        <td>₹ {{ t.amount }}</td>
+
+        <td [class.income]="t.type==='income'"
+            [class.expense]="t.type==='expense'">
+          {{ t.type }}
+        </td>
+
+        <td>{{ t.note || '-' }}</td>
+
+        <td>
+          <button class="delete-btn" (click)="delete(t._id)">
+            Delete
+          </button>
+        </td>
+
+      </tr>
+    </tbody>
+  </table>
+
+</div>
